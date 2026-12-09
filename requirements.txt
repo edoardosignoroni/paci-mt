@@ -1,0 +1,6 @@
+# Versions the release was tested with
+torch==2.9.1
+transformers==5.17.0
+peft==0.21.0
+sentencepiece==0.1.99
+safetensors==0.8.0
